@@ -1796,6 +1796,7 @@ runs:
         CONFIG_DEBUG_SPINLOCK=n
         CONFIG_DEBUG_ATOMIC_SLEEP=n
         CONFIG_GDB_SCRIPTS=n
+        CONFIG_KSU_SUSFS_HIDE_KSU_SUSFS_SYMBOLS=y
         EOF
         # 5.15 and newer already have it; without it AES-GCM (IKEv2 VPN) hashes in plain C
         if [ "$KERNEL_VER" = 5.10 ]; then
